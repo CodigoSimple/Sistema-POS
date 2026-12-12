@@ -1,0 +1,15 @@
+[
+  { "type": "title",     "value": "MMMMMMMMMM-MM" },
+  { "type": "imagen",     "value": "pepsi07" },
+  { "type": "separador" },
+  { "type": "text",      "value": "Fecha: 2025-01-01" },
+  { "type": "separador" },
+  { "type": "text",      "value": "Producto A" },
+  { "type": "key-value", "name": "Precio", "value": "$120" },
+  { "type": "text",      "value": "Producto B" },
+  { "type": "key-value", "name": "Precio", "value": "$80" },
+  { "type": "separador" },
+  { "type": "key-value", "name": "TOTAL",  "value": "$200" },
+  { "type": "spacer",    "value": 3 },
+  { "type": "codigoB",    "value": "ABC1" }
+]
